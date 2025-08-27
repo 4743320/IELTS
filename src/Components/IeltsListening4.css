@@ -1,0 +1,65 @@
+.ielts-container {
+  display: flex;
+  flex-direction: row;
+  gap: 0; /* no gap between columns unless you want space */
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.left-column {
+  flex: 0 0 47%; /* fixed to 50% width */
+  border-right: 2px ;
+  padding-right: 20px;
+}
+
+.right-column {
+  flex: 0 0 50%; /* fixed to 50% width */
+  padding-left: 20px;
+  overflow-x: auto;
+}
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+.left-column p {
+  margin-top: 20px;
+  line-height: 1.5;
+}
+.right-column h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.right-column p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+.notes-box {
+  border: 3px solid black;
+  padding: 15px;
+  border-radius: 5px;
+  /* Ensures notes box doesn't interfere with scrolling */
+  min-height: min-content;
+}
+
+.notes-box ul {
+  padding-left: 20px;
+}
+
+.notes-box input[type="text"] {
+  width: 100px;
+  padding: 5px 5px;
+  margin: 0 2px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+}
+
+.left-column audio {
+  width: 60%;
+  max-width: 600px;
+  margin-top: 10px;
+  display: block;
+}

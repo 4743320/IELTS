@@ -1,0 +1,123 @@
+
+.ielts-container {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.left-column {
+  flex: 1;
+  border-right: 2px solid #ccc;
+  padding-right: 20px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.right-column {
+  flex: 1;
+  padding-left: 20px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.question-block {
+  margin-bottom: 20px;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column !important;
+  gap: 10px;
+  margin-top: 5px;
+  align-items: flex-start;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.inline-blank {
+  width: 100px;
+  border: 1px solid #999;
+  margin: 0 5px;
+  padding: 3px;
+}
+
+.tf{
+    line-height: 2.0;
+  margin-bottom: 16px;
+  font-style: italic;
+
+}
+
+.ielts-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.question-block p {
+  margin-bottom: 12px;
+}
+
+.mf{
+
+    line-height: 1.8;
+}
+
+/*.question-block1 {
+  margin: auto;
+  width: 300px;
+  height: 200px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}*/
+
+.center-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+     /* Full screen height */
+   /* optional light background */
+}
+
+.question-block1 {
+  border: 1px solid black;
+  padding: 5px;
+  width: 200px;          /* Fixed small width */
+  background-color: white;
+  text-align: center;
+   /* optional: makes it look cleaner */
+}
+.dropdown {
+  width: 120px; /* or 150px, adjust as needed */
+  padding: 4px;
+  font-size: 16px;
+}
+.question-block2 {
+  border: 1px solid black;
+  padding: 3px;
+          /* Fixed small width */
+  background-color: white;
+  
+}
+
+
+.left-column h2,
+.left-column h3,
+.left-column p,
+.left-column img {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.left-column br {
+  display: none; /* Remove big breaks if you're using <br/> for spacing */
+}

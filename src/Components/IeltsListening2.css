@@ -1,0 +1,69 @@
+.ielts-container {
+  display: flex;
+  gap: 40px;
+  font-family: Arial, sans-serif;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* Left column (Audio & title) */
+.left-column {
+  flex: 0 0 240px;
+}
+
+.left-column h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.left-column audio {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.audioscript-link {
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Right column (Questions) */
+.right-column {
+  flex: 1;
+  max-width: 800px;
+}
+
+.right-column h3 {
+  margin-top: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.question-block {
+  margin-bottom: 20px;
+}
+
+.question-block p {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+}
+
+.question-block label {
+  display: block;
+  margin: 4px 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.question-block input[type="radio"],
+.question-block input[type="checkbox"] {
+  margin-right: 6px;
+  transform: translateY(1px);
+}
+
+/* Slightly lighter secondary text */
+.right-column strong {
+  font-weight: bold;
+}

@@ -1,0 +1,70 @@
+.ielts-container {
+  display: flex;
+  flex-direction: row;
+  gap: 0; /* no gap between columns unless you want space */
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.left-column {
+  flex: 0 0 47%; /* fixed to 50% width */
+  border-right: 2px ;
+  padding-right: 20px;
+}
+
+.right-column {
+  flex: 0 0 50%; /* fixed to 50% width */
+  padding-left: 20px;
+  overflow-x: auto;
+}
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+.left-column p {
+  margin-top: 20px;
+  line-height: 1.5;
+}
+.right-column h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.right-column p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Question block */
+.question-block {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.question-block p {
+  margin: 0 0 10px 0;
+}
+
+.question-block label {
+  display: block;       /* vertical layout */
+  margin-bottom: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.question-block input[type="radio"],
+.question-block input[type="checkbox"] {
+  margin-right: 5px;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.blank {
+  width: 80px;
+  padding: 4px;
+  margin: 0 2px;
+}
